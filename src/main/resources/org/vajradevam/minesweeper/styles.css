@@ -1,0 +1,195 @@
+/* Root styling */
+.root {
+    -fx-background-color: #f0f0f0;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Status labels */
+.status-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 15px;
+    -fx-background-color: #000000;
+    -fx-text-fill: #ff0000;
+    -fx-font-family: "Courier New", monospace;
+    -fx-border-color: #808080 #ffffff #ffffff #808080;
+    -fx-border-width: 3px;
+}
+
+/* Reset button */
+.reset-button {
+    -fx-font-size: 32px;
+    -fx-pref-width: 80px;
+    -fx-pref-height: 60px;
+    -fx-background-color: #c0c0c0;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 3px;
+    -fx-cursor: hand;
+}
+
+.reset-button:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+.reset-button:pressed {
+    -fx-border-color: #808080 #ffffff #ffffff #808080;
+}
+
+/* Cell buttons */
+.cell-button {
+    -fx-background-color: #c0c0c0;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 3px;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.cell-button:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+.cell-button:pressed {
+    -fx-border-color: #808080 #ffffff #ffffff #808080;
+}
+
+/* Revealed cell */
+.cell-button.revealed {
+    -fx-background-color: #e0e0e0;
+    -fx-border-color: #808080;
+    -fx-border-width: 1px;
+}
+
+/* Flagged cell */
+.cell-button.flagged {
+    -fx-background-color: #00cc00 !important;
+}
+
+/* Mine cell */
+.cell-button.mine {
+    -fx-background-color: #ff6666 !important;
+}
+
+/* Exploded mine */
+.cell-button.mine-exploded {
+    -fx-background-color: #ff0000 !important;
+}
+
+/* Number colors */
+.cell-button.number-1 {
+    -fx-text-fill: #0000ff;
+}
+
+.cell-button.number-2 {
+    -fx-text-fill: #008000;
+}
+
+.cell-button.number-3 {
+    -fx-text-fill: #ff0000;
+}
+
+.cell-button.number-4 {
+    -fx-text-fill: #000080;
+}
+
+.cell-button.number-5 {
+    -fx-text-fill: #800000;
+}
+
+.cell-button.number-6 {
+    -fx-text-fill: #008080;
+}
+
+.cell-button.number-7 {
+    -fx-text-fill: #000000;
+}
+
+.cell-button.number-8 {
+    -fx-text-fill: #808080;
+}
+
+/* Grid pane */
+.grid-pane {
+    -fx-background-color: #808080;
+    -fx-padding: 5px;
+}
+
+/* Menu bar */
+.menu-bar {
+    -fx-background-color: #f0f0f0;
+}
+
+.menu-item {
+    -fx-padding: 5px 10px;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #c0c0c0;
+    -fx-border-color: #ffffff #808080 #808080 #ffffff;
+    -fx-border-width: 2px;
+    -fx-padding: 5px 15px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #d0d0d0;
+}
+
+.button:pressed {
+    -fx-border-color: #808080 #ffffff #ffffff #808080;
+}
+
+/* Table view */
+.table-view {
+    -fx-background-color: #ffffff;
+}
+
+.table-view .column-header {
+    -fx-background-color: #c0c0c0;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f5f5f5;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #0078d7;
+    -fx-text-fill: white;
+}
+
+/* Dialog */
+.dialog-pane {
+    -fx-background-color: #f0f0f0;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #0078d7;
+    -fx-text-fill: white;
+}
+
+/* Spinner */
+.spinner {
+    -fx-pref-width: 100px;
+}
+
+/* Tab pane */
+.tab-pane {
+    -fx-background-color: #f0f0f0;
+}
+
+.tab {
+    -fx-background-color: #c0c0c0;
+    -fx-border-color: #808080;
+}
+
+.tab:selected {
+    -fx-background-color: #f0f0f0;
+    -fx-font-weight: bold;
+}
